@@ -1,3 +1,5 @@
+<img width="1024" height="576" alt="image" src="https://github.com/user-attachments/assets/33715dc4-affe-4a47-ace3-3b7525fc29be" />
+
 # metal-frame-pacing-bench
 
 > **Reference Symptom:** *"M5 Pro external 5K 165Hz display: Window animations and scrolling UI appear to render at ~60Hz/jitter while cursor remains perfectly smooth."*
